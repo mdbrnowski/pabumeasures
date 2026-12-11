@@ -1,6 +1,6 @@
 [project]
 name = "pabumeasures"
-version = "0.2.2"
+version = "0.2.3"
 description = "Measures on participatory budgeting elections"
 readme = "README.md"
 authors = [
@@ -12,6 +12,8 @@ license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = [
     "pabutools>=1.2.3",
+    # pabutools imports PULP_CBC_CMD, which was removed in pulp 4.0
+    "pulp<4",
 ]
 keywords = ["participatory budgeting", "social choice"]
 classifiers = [
